@@ -1,0 +1,27 @@
+@model Web.Models.JobDto
+
+<h1>@Model.Title</h1>
+
+<hr />
+
+<p>
+    <strong>Lokasyon:</strong>
+    @Model.Location
+</p>
+
+<p>
+    <strong>Çalışma Tipi:</strong>
+    @Model.Type
+</p>
+
+<p>
+    <strong>Açıklama:</strong>
+</p>
+
+<p>
+    @Model.Description
+</p>
+
+<a href="/Jobs">
+    Listeye Dön
+</a>

@@ -41,5 +41,16 @@ namespace API.Controllers
             _context.SaveChanges();
             return Ok(job);
         }
+
+        [HttpGet("{id}")]
+        public IActionResult GetById(int id)
+        {
+            var job = _context.Jobs.FirstOrDefault(x => x.Id == id);
+
+            if (job == null)
+                return NotFound();
+
+            return Ok(job);
+        }
     }
 }
